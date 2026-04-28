@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siapkan Diri Kalian untuk FGHS!</title>
+    <style>
+        /* Nuansa Hijau Estetik & Modern */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #f1f8e9 0%, #dcedc8 100%);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            border: 2px solid #81c784;
+            max-width: 400px;
+            width: 85%;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            color: #2e7d32;
+            font-size: 24px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #558b2f;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .sticker {
+            width: 140px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-transform: uppercase;
+        }
+
+        /* Tombol Siap Banget (Tujuan Akhir) */
+        #yesBtn {
+            background-color: #4caf50;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            background-color: #388e3c;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+        }
+
+        /* Tombol Siap (Yang Menghindar) */
+        #noBtn {
+            background-color: #a5d6a7;
+            color: #2e7d32;
+            position: relative;
+        }
+
+        #successMessage {
+            display: none;
+            animation: zoomIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes zoomIn {
+            from { opacity: 0; transform: scale(0.5); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .music-info {
+            font-size: 10px;
+            color: #999;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe style="display:none" width="0" height="0" src="https://www.youtube.com/embed/5qap5aO4i9A?autoplay=1&loop=1&playlist=5qap5aO4i9A" frameborder="0" allow="autoplay"></iframe>
+
+    <div class="container">
+        <div id="content">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmo0Z3R6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6Jm10PXNm/3o7TKMGpxxrmuS9S00/giphy.gif" alt="Semangat" class="sticker">
+            
+            <h1>FGHS IS CALLING! 🌿</h1>
+            <p>Siapkah kamu untuk Festival Generasi Hijau tahun ini?</p>
+            
+            <div class="btn-group">
+                <button id="yesBtn" onclick="showSuccess()">SIAP BANGET!</button>
+                
